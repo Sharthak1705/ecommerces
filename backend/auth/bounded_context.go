@@ -4,12 +4,12 @@ import (
 	"context"
 	"database/sql"
 
-	"github.com/bkielbasa/go-ecommerce/backend/auth/adapter"
-	"github.com/bkielbasa/go-ecommerce/backend/auth/app"
-	"github.com/bkielbasa/go-ecommerce/backend/auth/domain"
-	"github.com/bkielbasa/go-ecommerce/backend/auth/port"
-	"github.com/bkielbasa/go-ecommerce/backend/internal/application"
-	"github.com/bkielbasa/go-ecommerce/backend/internal/https"
+	"github.com/sharthak1705/go-ecommerce/backend/auth/adapter"
+	"github.com/sharthak1705/go-ecommerce/backend/auth/app"
+	"github.com/sharthak1705/go-ecommerce/backend/auth/domain"
+	"github.com/sharthak1705/go-ecommerce/backend/auth/port"
+	"github.com/sharthak1705/go-ecommerce/backend/internal/application"
+	"github.com/sharthak1705/go-ecommerce/backend/internal/https"
 	"github.com/gorilla/mux"
 )
 

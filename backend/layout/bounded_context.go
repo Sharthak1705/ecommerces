@@ -4,10 +4,10 @@ import (
 	"context"
 	_ "embed"
 
-	authDomain "github.com/bkielbasa/go-ecommerce/backend/auth/domain"
-	"github.com/bkielbasa/go-ecommerce/backend/cart/domain"
-	"github.com/bkielbasa/go-ecommerce/backend/internal/application"
-	"github.com/bkielbasa/go-ecommerce/backend/productcatalog"
+	authDomain "github.com/sharthak1705/go-ecommerce/backend/auth/domain"
+	"github.com/sharthak1705/go-ecommerce/backend/cart/domain"
+	"github.com/sharthak1705/go-ecommerce/backend/internal/application"
+	"github.com/sharthak1705/go-ecommerce/backend/productcatalog"
 	"github.com/sirupsen/logrus"
 )
 

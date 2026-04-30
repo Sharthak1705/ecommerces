@@ -7,7 +7,7 @@ import (
 	_ "net/http/pprof"
 	"sync"
 
-	"github.com/bkielbasa/go-ecommerce/backend/internal/dependency"
+	"github.com/sharthak1705/go-ecommerce/backend/internal/dependency"
 	"github.com/gorilla/mux"
 	"go.opentelemetry.io/contrib/instrumentation/github.com/gorilla/mux/otelmux"
 )

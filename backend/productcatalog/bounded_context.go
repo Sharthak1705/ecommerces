@@ -3,7 +3,7 @@ package productcatalog
 import (
 	"database/sql"
 
-	"github.com/bkielbasa/go-ecommerce/backend/internal/application"
+	"github.com/sharthak1705/go-ecommerce/backend/internal/application"
 )
 
 func New(db *sql.DB) (application.BoundedContext, ProductService) {

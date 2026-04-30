@@ -3,7 +3,7 @@ package domain_test
 import (
 	"testing"
 
-	"github.com/bkielbasa/go-ecommerce/backend/cart/domain"
+	"github.com/sharthak1705/go-ecommerce/backend/cart/domain"
 	"github.com/matryer/is"
 )
 

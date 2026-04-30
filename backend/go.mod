@@ -1,4 +1,4 @@
-module github.com/bkielbasa/go-ecommerce/backend
+module github.com/sharthak1705/go-ecommerce/backend
 
 go 1.20
 

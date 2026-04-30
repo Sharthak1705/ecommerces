@@ -2,7 +2,7 @@
 
 package auth_test
 
-import "github.com/bkielbasa/go-ecommerce/backend/auth/adapter"
+import "github.com/sharthak1705/go-ecommerce/backend/auth/adapter"
 
 func init() {
 	authStorage = adapter.NewInMemoryAuthStorage()

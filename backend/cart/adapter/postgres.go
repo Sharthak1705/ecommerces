@@ -5,7 +5,7 @@ import (
 	"database/sql"
 	"fmt"
 
-	"github.com/bkielbasa/go-ecommerce/backend/cart/domain"
+	"github.com/sharthak1705/go-ecommerce/backend/cart/domain"
 )
 
 type postgres struct {

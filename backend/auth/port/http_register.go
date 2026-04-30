@@ -5,8 +5,8 @@ import (
 	"errors"
 	"net/http"
 
-	"github.com/bkielbasa/go-ecommerce/backend/auth/domain"
-	"github.com/bkielbasa/go-ecommerce/backend/internal/https"
+	"github.com/sharthak1705/go-ecommerce/backend/auth/domain"
+	"github.com/sharthak1705/go-ecommerce/backend/internal/https"
 )
 
 type NewClient struct {

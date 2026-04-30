@@ -2,7 +2,7 @@
 
 package cart_test
 
-import "github.com/bkielbasa/go-ecommerce/backend/cart/adapter"
+import "github.com/sharthak1705/go-ecommerce/backend/cart/adapter"
 
 func init() {
 	storage = adapter.NewInMemory()

@@ -4,7 +4,7 @@ import (
 	"context"
 	"database/sql"
 
-	"github.com/bkielbasa/go-ecommerce/backend/auth/domain"
+	"github.com/sharthak1705/go-ecommerce/backend/auth/domain"
 	_ "github.com/lib/pq"
 )
 

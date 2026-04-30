@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/bkielbasa/go-ecommerce/backend/cart/app"
-	"github.com/bkielbasa/go-ecommerce/backend/cart/domain"
+	"github.com/sharthak1705/go-ecommerce/backend/cart/app"
+	"github.com/sharthak1705/go-ecommerce/backend/cart/domain"
 )
 
 var storage app.CartStorage

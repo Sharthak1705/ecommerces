@@ -5,7 +5,7 @@ import (
 	"database/sql"
 	"time"
 
-	"github.com/bkielbasa/go-ecommerce/backend/auth/domain"
+	"github.com/sharthak1705/go-ecommerce/backend/auth/domain"
 	_ "github.com/lib/pq"
 )
 

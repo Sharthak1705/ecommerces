@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/bkielbasa/go-ecommerce/backend/cart/adapter"
+	"github.com/sharthak1705/go-ecommerce/backend/cart/adapter"
 	_ "github.com/lib/pq"
 )
 

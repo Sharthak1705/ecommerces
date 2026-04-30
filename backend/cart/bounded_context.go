@@ -5,11 +5,11 @@ import (
 	"database/sql"
 	"errors"
 
-	"github.com/bkielbasa/go-ecommerce/backend/cart/adapter"
-	"github.com/bkielbasa/go-ecommerce/backend/cart/app"
-	"github.com/bkielbasa/go-ecommerce/backend/cart/domain"
-	"github.com/bkielbasa/go-ecommerce/backend/internal/application"
-	"github.com/bkielbasa/go-ecommerce/backend/productcatalog"
+	"github.com/sharthak1705/go-ecommerce/backend/cart/adapter"
+	"github.com/sharthak1705/go-ecommerce/backend/cart/app"
+	"github.com/sharthak1705/go-ecommerce/backend/cart/domain"
+	"github.com/sharthak1705/go-ecommerce/backend/internal/application"
+	"github.com/sharthak1705/go-ecommerce/backend/productcatalog"
 	"github.com/sirupsen/logrus"
 )
 

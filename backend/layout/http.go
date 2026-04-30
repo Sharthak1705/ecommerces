@@ -7,7 +7,7 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/bkielbasa/go-ecommerce/backend/internal/observability"
+	"github.com/sharthak1705/go-ecommerce/backend/internal/observability"
 	"github.com/gorilla/mux"
 	"github.com/gorilla/sessions"
 )

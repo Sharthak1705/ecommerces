@@ -8,7 +8,7 @@ import (
   "io"
 	"net/http"
 
-	"github.com/bkielbasa/go-ecommerce/backend/auth/domain"
+	"github.com/sharthak1705/go-ecommerce/backend/auth/domain"
 )
 
 func (handler httpHandler) Login(w http.ResponseWriter, r *http.Request) {

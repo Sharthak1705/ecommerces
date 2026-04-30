@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"github.com/bkielbasa/go-ecommerce/backend/internal/https"
+	"github.com/sharthak1705/go-ecommerce/backend/internal/https"
 )
 
 type Client struct {

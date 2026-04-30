@@ -7,8 +7,8 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/bkielbasa/go-ecommerce/backend/cart/domain"
-	"github.com/bkielbasa/go-ecommerce/backend/internal/https"
+	"github.com/sharthak1705/go-ecommerce/backend/cart/domain"
+	"github.com/sharthak1705/go-ecommerce/backend/internal/https"
 	"github.com/gorilla/mux"
 )
 

@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/bkielbasa/go-ecommerce/backend/productcatalog"
+	"github.com/sharthak1705/go-ecommerce/backend/productcatalog"
 )
 
 func init() {

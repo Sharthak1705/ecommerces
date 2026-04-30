@@ -4,7 +4,7 @@ import (
 	"errors"
 	"net/http"
 
-	"github.com/bkielbasa/go-ecommerce/backend/internal/https"
+	"github.com/sharthak/go-ecommerce/backend/internal/https"
 )
 
 // @Router       /auth/logout [delete]
